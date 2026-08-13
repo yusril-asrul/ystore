@@ -1,3 +1,5 @@
+
+
 # yStore
 
 > **⚠️ PROYEK INI BELUM SIAP DEPLOY**
@@ -22,7 +24,11 @@ yStore adalah aplikasi toko pakaian pria (fashion pria) berbasis Laravel + Livew
 - Alpine.js
 - SQLite
 
-### Bug yang Diketahui
+> 💡 **Catatan:** Akun admin default (`admin@ystore.com` / `password`) akan dibuat setelah menjalankan `php artisan db:seed`.
+
+---
+
+## Bug yang Diketahui
 
 - [ ] Angka badge keranjang di navbar kadang tidak sinkron
 - [ ] Slug produk bisa duplikat saat edit nama
